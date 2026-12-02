@@ -1,0 +1,2 @@
+# my-expenses
+expenses database
